@@ -1,0 +1,31 @@
+# compiled output
+/dist
+/node_modules
+
+# logs
+*.log
+npm-debug.log*
+
+# coverage
+/coverage
+
+# local SQLite database (DB_DRIVER=sqlite no-Docker run path)
+/data
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+
+# env (local overrides only — .env.example and .env.test are committed on purpose)
+.env
+.env.local
+
+# IDE
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# CLAUDE
+claude_session.md
+
